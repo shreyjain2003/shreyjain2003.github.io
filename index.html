@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Shreyansh Jain | GitHub Portfolio</title>
+    <title>Shreyansh Jain | Software Developer Portfolio</title>
+
+    <!-- SEO / ATS -->
+    <meta name="description" content="Shreyansh Jain - Software Developer, Data Science student, DevOps and Cloud enthusiast. Projects in C#, .NET, Python, SQL, Docker, AWS.">
+    <meta name="keywords" content="Software Developer, C#, .NET, Python, SQL, Docker, AWS, DevOps, Data Science, GitHub Portfolio">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -19,29 +23,30 @@
         body {
             background: #0f172a;
             color: #e5e7eb;
+            line-height: 1.7;
         }
 
         header {
-            padding: 70px 20px;
+            padding: 80px 20px;
             text-align: center;
             background: linear-gradient(135deg, #2563eb, #9333ea);
         }
 
         header h1 {
-            font-size: 2.8rem;
+            font-size: 3rem;
             font-weight: 700;
         }
 
         header p {
-            margin-top: 12px;
-            font-size: 1.1rem;
-            opacity: 0.9;
+            margin-top: 14px;
+            font-size: 1.15rem;
+            opacity: 0.95;
         }
 
         header a {
             display: inline-block;
-            margin-top: 22px;
-            padding: 10px 26px;
+            margin-top: 26px;
+            padding: 12px 28px;
             background: #020617;
             color: #fff;
             text-decoration: none;
@@ -49,33 +54,74 @@
             font-weight: 500;
         }
 
-        section {
+        main {
             max-width: 1100px;
             margin: auto;
             padding: 60px 20px;
         }
 
-        .section-title {
-            text-align: center;
+        section {
+            margin-bottom: 70px;
+        }
+
+        h2 {
             font-size: 2rem;
-            margin-bottom: 35px;
+            margin-bottom: 24px;
+            text-align: center;
         }
 
-        .repo-grid {
+        /* Summary */
+        .summary {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+
+        /* Skills */
+        .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 22px;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
         }
 
-        .repo-card {
+        .skill-card {
             background: #020617;
             padding: 22px;
             border-radius: 14px;
             border: 1px solid #1e293b;
-            transition: all 0.3s ease;
         }
 
-        .repo-card:hover {
+        .skill-card h3 {
+            margin-bottom: 10px;
+            color: #60a5fa;
+            font-size: 1.1rem;
+        }
+
+        .skill-card p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        /* Repos */
+        .repo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        article.repo-card {
+            background: #020617;
+            padding: 22px;
+            border-radius: 14px;
+            border: 1px solid #1e293b;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        article.repo-card:hover {
             transform: translateY(-6px);
             box-shadow: 0 12px 35px rgba(0,0,0,0.45);
         }
@@ -116,42 +162,71 @@
             font-size: 0.9rem;
             opacity: 0.7;
         }
-
-        .error {
-            text-align: center;
-            color: #f87171;
-            margin-top: 20px;
-        }
     </style>
 </head>
 <body>
 
 <header>
     <h1>Shreyansh Jain</h1>
-    <p>B.Tech CSE (Data Science) | Software Developer | DevOps & Cloud Learner</p>
-    <a href="https://github.com/shreyjain2003" target="_blank">Visit GitHub</a>
+    <p>Software Developer | Data Science | DevOps & Cloud</p>
+    <a href="https://github.com/shreyjain2003" target="_blank">GitHub Profile</a>
 </header>
 
-<section>
-    <h2 class="section-title">🚀 My GitHub Repositories</h2>
-    <div id="repos" class="repo-grid"></div>
-    <div id="error" class="error"></div>
-</section>
+<main>
+
+    <!-- Professional Summary (ATS GOLD) -->
+    <section>
+        <h2>Professional Summary</h2>
+        <p class="summary">
+            Final-year B.Tech Computer Science (Data Science) student with hands-on experience
+            in software development, data analysis, and DevOps fundamentals. Skilled in C#, .NET,
+            Python, SQL, Docker, AWS, and Git-based workflows. Passionate about building scalable,
+            reliable, and maintainable software systems.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>C#, .NET, Python, Java, SQL</p>
+            </div>
+            <div class="skill-card">
+                <h3>Data & ML</h3>
+                <p>Data Analysis, Machine Learning Basics, Pandas, NumPy</p>
+            </div>
+            <div class="skill-card">
+                <h3>DevOps & Cloud</h3>
+                <p>Docker, GitHub Actions, Jenkins (basic), AWS (EC2, IAM)</p>
+            </div>
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code, Linux, Azure Data Studio</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>GitHub Projects</h2>
+        <div id="repos" class="repo-grid"></div>
+    </section>
+
+</main>
 
 <footer>
-    © 2026 Shreyansh Jain • Built with ❤️ on GitHub Pages
+    © 2026 Shreyansh Jain • Portfolio powered by GitHub Pages
 </footer>
 
 <script>
     const username = "shreyjain2003";
     const repoContainer = document.getElementById("repos");
-    const errorBox = document.getElementById("error");
-
     const CACHE_KEY = "github_repo_cache";
-    const CACHE_TTL = 60 * 60 * 1000; // 1 hour
+    const CACHE_TTL = 60 * 60 * 1000;
 
     async function loadRepos() {
-        // 1️⃣ Try cache first
         const cached = localStorage.getItem(CACHE_KEY);
         if (cached) {
             const { data, time } = JSON.parse(cached);
@@ -161,14 +236,8 @@
             }
         }
 
-        // 2️⃣ Fetch from GitHub
         try {
             const response = await fetch(`https://api.github.com/users/${username}/repos`);
-
-            if (!response.ok) {
-                throw new Error("Rate limit exceeded");
-            }
-
             const repos = await response.json();
 
             localStorage.setItem(
@@ -177,32 +246,27 @@
             );
 
             renderRepos(repos);
-
-        } catch (err) {
-            errorBox.innerHTML =
-                "⚠️ GitHub API rate limit reached. Please refresh later or visit GitHub directly.";
+        } catch {
+            repoContainer.innerHTML = "<p>Unable to load repositories.</p>";
         }
     }
 
     function renderRepos(repos) {
         repoContainer.innerHTML = "";
-
         repos
             .filter(repo => !repo.fork)
             .forEach(repo => {
-                const card = document.createElement("div");
+                const card = document.createElement("article");
                 card.className = "repo-card";
-
                 card.innerHTML = `
                     <h3>${repo.name}</h3>
-                    <p>${repo.description || "No description provided."}</p>
+                    <p>${repo.description || "Project repository on GitHub."}</p>
                     <div class="repo-meta">
-                        <span>🛠 ${repo.language || "N/A"}</span>
+                        <span>${repo.language || "General"}</span>
                         <span>⭐ ${repo.stargazers_count}</span>
                     </div>
-                    <a href="${repo.html_url}" target="_blank">View Repo</a>
+                    <a href="${repo.html_url}" target="_blank">View Repository</a>
                 `;
-
                 repoContainer.appendChild(card);
             });
     }
